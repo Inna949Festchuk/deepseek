@@ -17,3 +17,23 @@ services:
 volumes:
   ollama:
     driver: local
+
+
+  # ollama-cat:
+  #     container_name: mbare_dev_ollama_cat
+  #     image: ollama/ollama:0.3.9
+  #     volumes:
+  #       - ./ollama:/root/.ollama
+  #     ports:
+  #       - 11435:11434
+  #     environment:
+  #       - no_proxy=0.0.0.0
+  #       - NO_PROXY=0.0.0.0
+  #       - gpus=all
+  #     deploy:
+  #       resources:
+  #         reservations:
+  #           devices:
+  #             - driver: nvidia
+  #               count: 2
+  #               capabilities: [ gpu ]
